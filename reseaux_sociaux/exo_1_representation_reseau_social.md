@@ -2,12 +2,12 @@
 
 ## 1. Alban, Béatrice, Charles, Déborah, Éric, Fatima, Gérald et Hélène sont inscrits sur Instagram  
 - Alban suit Béatrice, Éric et Fatima.
-- Éric suit Fatima et Alban.
+- Éric suit Fatima.
 - Béatrice suit Alban, Charles, Déborah.
-- Fatima suit Alban et Éric.
+- Fatima suit Éric.
 - Charles suit Béatrice, Déborah et Gérald.
-- Gérald suit Charles et Déborah.
-- Déborah suit Béatrice, Charles et Gérald.
+- Gérald suit Déborah.
+- Déborah suit Béatrice et Gérald.
 
 Répondez aux questions suivantes :
 1. Qui a le plus de followers ?
